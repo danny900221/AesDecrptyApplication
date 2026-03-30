@@ -1,0 +1,3 @@
+#table_name,pk_column,eff_date_column,encrypted_column1,encrypted_column2,encrypted_column3,encrypted_column4
+fm,fm_no,eff_date_from,ofc_tel,mobile
+

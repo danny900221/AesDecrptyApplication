@@ -1,0 +1,7 @@
+# PostgreSQL settings for uat2 profile
+spring.datasource.url=jdbc:postgresql://<host>:5432/<database>
+spring.datasource.username=<username>
+spring.datasource.password=<password>
+spring.datasource.driver-class-name=org.postgresql.Driver
+server.port=8082
+

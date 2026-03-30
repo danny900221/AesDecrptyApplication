@@ -1,0 +1,5 @@
+table,column,Key1,Key2
+pfs_vendor_if,liaisons_tel,pfs_vendor_no,eff_date_from
+pfs_vendor_if,liaisons_email,pfs_vendor_no,eff_date_from
+pfs_vendor_if,accountant_tel,pfs_vendor_no,eff_date_from
+pfs_vendor_if,accountant_email,pfs_vendor_no,eff_date_from

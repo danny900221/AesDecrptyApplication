@@ -1,0 +1,3 @@
+table,column,Key1,Key2
+vendor_contact_if,phone_number,vendor_no,eff_date_from
+vendor_contact_if,email,vendor_no,eff_date_from

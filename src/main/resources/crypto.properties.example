@@ -1,0 +1,10 @@
+# AES-128 key in Base64 format (16 bytes after decode)
+# Example only: replace with your own key.
+crypto.aes.key=REPLACE_WITH_BASE64_AES_128_KEY
+
+crypto.algorithm=AES
+crypto.transformation=AES/GCM/NoPadding
+crypto.key.size=128
+crypto.iv.length=12
+crypto.gcm.tag.length=128
+
